@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">MoodleApp</string>
+
+    <!-- Login -->
+    <string name="login_boton_google">Iniciar sesión con Google</string>
+    <string name="login_abriendo_selector">Abriendo selector de cuentas...</string>
+    <string name="login_credencial_no_reconocida">Credencial no reconocida</string>
+    <string name="login_error">Error de login: %1$s</string>
+    <string name="login_verificando">Verificando %1$s en Moodle...</string>
+    <string name="login_correo_no_registrado">Tu correo (%1$s) no está registrado en Moodle</string>
+
+    <!-- Cursos -->
+    <string name="cursos_titulo">Mis cursos</string>
+    <string name="cursos_cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Actividades -->
+    <string name="actividades_titulo">Actividades</string>
+    <string name="actividades_tipo_no_soportado">Tipo no soportado: %1$s</string>
+    <string name="actividad_tipo_tarea">Tarea</string>
+    <string name="actividad_tipo_foro">Foro</string>
+    <string name="actividad_tipo_recurso">Recurso</string>
+    <string name="actividad_tipo_enlace">Enlace</string>
+    <string name="actividad_tipo_pagina">Página</string>
+
+    <!-- Foro / Discusión -->
+    <string name="foro_titulo">Discusiones</string>
+    <string name="discusion_titulo_defecto">Discusión</string>
+    <string name="discusion_asunto_hint">Asunto</string>
+    <string name="discusion_mensaje_hint">Escribe tu intervención</string>
+    <string name="discusion_publicar">Publicar</string>
+    <string name="discusion_publicando">Publicando...</string>
+    <string name="discusion_falta_mensaje">Escribe un mensaje antes de publicar</string>
+    <string name="discusion_no_cargada">Aún no se ha cargado la discusión</string>
+    <string name="discusion_re_asunto">Re: %1$s</string>
+    <string name="discusion_error_publicar">Error al publicar: %1$s</string>
+    <string name="discusion_publicado_ok">¡Publicado correctamente!</string>
+    <string name="discusion_red_publicar">Red al publicar: %1$s</string>
+    <string name="discusion_sin_asunto">(sin asunto)</string>
+
+    <!-- Tarea -->
+    <string name="tarea_hint_respuesta">Escribe tu respuesta aquí</string>
+    <string name="tarea_enviar">Enviar tarea</string>
+    <string name="tarea_entrega_hasta">Entrega hasta: %1$s</string>
+    <string name="tarea_sin_fecha_limite">Sin fecha límite</string>
+    <string name="tarea_titulo_defecto">Tarea</string>
+    <string name="tarea_no_encontrada">No se encontró el detalle de la tarea (courseid=%1$d)</string>
+    <string name="tarea_error_leer">Error leyendo tarea: %1$s</string>
+    <string name="tarea_falta_respuesta">Escribe una respuesta antes de enviar</string>
+    <string name="tarea_guardando">Guardando respuesta...</string>
+    <string name="tarea_error_guardar">Error al guardar: %1$s</string>
+    <string name="tarea_confirmando">Confirmando entrega...</string>
+    <string name="tarea_error_confirmar">Error al confirmar: %1$s</string>
+    <string name="tarea_entregada_ok">¡Tarea entregada correctamente!</string>
+    <string name="tarea_red_confirmar">Red al confirmar: %1$s</string>
+    <string name="tarea_red_guardar">Red al guardar: %1$s</string>
+
+    <!-- Mensajes comunes de red / error -->
+    <string name="error_generico">Error: %1$s</string>
+    <string name="error_red">Red: %1$s</string>
+    <string name="error_item">(error)</string>
+</resources>

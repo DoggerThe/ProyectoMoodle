@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "285703794914",
+    "project_id": "pruebas-5bacb",
+    "storage_bucket": "pruebas-5bacb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285703794914:android:4e406e5fb76623ea5f2ebb",
+        "android_client_info": {
+          "package_name": "com.example.moodleapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "285703794914-r2kkful3mgj1t5thdcaggbk61uhiflej.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.moodleapp",
+            "certificate_hash": "80705ec16d2010d681fb6c033040938e87f7b868"
+          }
+        },
+        {
+          "client_id": "285703794914-53t8cv0ds6ucn1b64u98ha3d5mj9t0gd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwLsJSToKLcvSMm0F5JrmK3TsGCR2PEY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "285703794914-53t8cv0ds6ucn1b64u98ha3d5mj9t0gd.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
